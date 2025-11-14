@@ -8,11 +8,5 @@ require (
 	github.com/x1ddos/csslex v0.0.0-20160125172232-7894d8ab8bfe
 	github.com/yuin/goldmark v1.4.13
 	golang.org/x/net v0.38.0
-	golang.org/x/oauth2 v0.0.0-20210514164344-f6687ab2804c
-)
-
-require (
-	github.com/golang/protobuf v1.4.2 // indirect
-	google.golang.org/appengine v1.6.6 // indirect
-	google.golang.org/protobuf v1.25.0 // indirect
+	golang.org/x/oauth2 v0.27.0
 )
